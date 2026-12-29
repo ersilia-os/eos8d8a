@@ -4,8 +4,8 @@
   "task": "Annotation",
   "subtask": "Activity prediction",
   "status": "extracted",
-  "caveat": "The 0s are decoys, molecules chosen because they look similar and never shown to be inactive. The 1s inhibit growth of M. tuberculosis, which is taken as a sign that they get into the cell.",
-  "licence_note": "No terms were found for this screening data, hence NOASSERTION. The October record gave no licence.",
+  "caveat": "The 0s are decoys: molecules with similar properties to an active but a different structure, never shown to be inactive. The 1s inhibit growth of M. tuberculosis, which is taken as a sign that they get into the cell.",
+  "licence_note": "The actives come from MLSMR screening data, for which no terms were found, hence NOASSERTION. The decoys come from ChEMBL (CC BY-SA 3.0). The October record gave no licence.",
   "label_origin": "measured",
   "negatives": "borrowed",
   "training_subset": "full",
@@ -31,7 +31,7 @@
       "data_license_basis": "unrecorded",
       "evidence": "fit/src/01_fit_oof.py trains the final model on every row of this file; the checkpoint's metadata.json gives 43,010 compounds and 3,910 actives",
       "confidence": "high",
-      "note": "Built by Ersilia after MycPermCheck. The fit README names the NIH MLSMR library as the source of actives and decoys; only part of the decoys was found in the table it names. 96 active rows are repeated. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
+      "note": "Built by Ersilia after MycPermCheck. The actives come from the NIH MLSMR library. The 39,100 decoys come from ChEMBL: all of them are in the ChEMBL list of eos3e6s, and only 19 are in the MLSMR table that the fit README names. 96 active rows are repeated. Descriptors: CheMeleon (eos9o72), CLAMP (eos3l5f) and Morgan."
     }
   ],
   "migration": {
